@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pethu Nivash Portfolio</title>
+    <link rel="stylesheet" href="pro.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header>
+      <div class="logo">Pethu Nivash</div>
+
+      <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="hero-content">
+        <h3>Hello, I'm</h3>
+        <h1>Pethu Nivash P</h1>
+
+        <h2>B.Sc Computer Science (AI & DS)</h2>
+
+        <p>
+          Aspiring Full Stack Developer passionate about building responsive
+          websites and innovative software solutions.
+        </p>
+
+        <a href="#contact" class="btn">Let's Connect</a>
+      </div>
+
+      <div class="hero-image">
+        <img src="NIVASH.jpeg" alt="Pethu Nivash" />
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <h2 class="title">About Me</h2>
+
+      <div class="card">
+        <p>
+          I am Pethu Nivash P, a B.Sc Computer Science (AI & DS) student at
+          Karpagam Academy of Higher Education. I am passionate about web
+          development and enjoy creating responsive and user-friendly websites.
+          I continuously work on improving my technical skills and gaining
+          practical experience through projects and certifications.
+        </p>
+
+        <br />
+
+        <h3>Career Objective</h3>
+
+        <p>
+          My goal is to become a successful Full Stack Developer and contribute
+          to innovative software solutions. I am eager to learn new technologies
+          and build a strong career in the IT industry.
+        </p>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <h2 class="title">Education</h2>
+
+      <div class="grid">
+        <div class="card">
+          <h3>B.Sc CS (AI & DS)</h3>
+          <p>Karpagam Academy of Higher Education</p>
+          <h4>CGPA : 8.2</h4>
+        </div>
+
+        <div class="card">
+          <h3>Higher Secondary</h3>
+          <p>SBK Higher Secondary School</p>
+          <h4>66%</h4>
+        </div>
+
+        <div class="card">
+          <h3>Secondary Education</h3>
+          <p>SBK Higher Secondary School</p>
+          <h4>72.2%</h4>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <h2 class="title">Skills</h2>
+
+      <div class="grid">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Python</div>
+        <div class="skill">Problem Solving</div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <h2 class="title">Projects</h2>
+
+      <div class="grid">
+        <div class="card">Smart Electric Analyzer</div>
+        <div class="card">Personal Profile Page</div>
+        <div class="card">Simple Portfolio Website</div>
+        <div class="card">Login Page Design</div>
+        <div class="card">Photo Gallery Page</div>
+        <div class="card">Restaurant Menu Page</div>
+        <div class="card">Resume Website</div>
+        <div class="card">Contact Form Page</div>
+        <div class="card">Landing Page</div>
+        <div class="card">Simple Blog Homepage</div>
+        <div class="card">Student Information Page</div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="section">
+      <h2 class="title">Certifications</h2>
+
+      <div class="card">
+        <p>✔ Web Development Certification</p>
+        <p>✔ Python Certification</p>
+        <p>✔ Artificial Intelligence Certification</p>
+      </div>
+    </section>
+
+    <!-- STRENGTHS -->
+    <section class="section">
+      <h2 class="title">Strengths</h2>
+
+      <div class="grid">
+        <div class="skill">Quick Learner</div>
+        <div class="skill">Hardworking</div>
+        <div class="skill">Problem Solver</div>
+        <div class="skill">Team Player</div>
+        <div class="skill">Self Motivated</div>
+      </div>
+    </section>
+
+    <!-- HOBBIES -->
+    <section class="section">
+      <h2 class="title">Hobbies</h2>
+
+      <div class="grid">
+        <div class="skill">Coding</div>
+        <div class="skill">Learning Technologies</div>
+        <div class="skill">Exploring AI Tools</div>
+        <div class="skill">Listening Music</div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <h2 class="title">Let's Talk</h2>
+
+      <div class="card contact">
+        <p>Email : pethunivash07@gmail.com</p>
+
+        <p>Phone : 6469741740</p>
+
+        <p>LinkedIn : linkedin.com/in/pethu-nivash-p-a96651374</p>
+      </div>
+    </section>
+
+    <footer>© 2026 Pethu Nivash | Portfolio Website</footer>
+    <script>
+      (function () {
+        const imgs = Array.from(document.querySelectorAll(".hero-image img"));
+        function handle(img) {
+          const container = img.closest(".hero-image");
+          function setLoaded() {
+            container.classList.add("loaded");
+            container.classList.remove("failed");
+          }
+          function setFailed() {
+            container.classList.add("failed");
+            container.classList.remove("loaded");
+            // Hide the image content (keeps element in DOM/layout but removes broken-icon)
+            img.style.visibility = "hidden";
+            img.style.opacity = "0";
+          }
+          if (img.complete) {
+            if (img.naturalWidth > 0) setLoaded();
+            else setFailed();
+          } else {
+            img.addEventListener("load", setLoaded);
+            img.addEventListener("error", setFailed);
+          }
+        }
+        function init() {
+          imgs.forEach(handle);
+        }
+        if (document.readyState === "loading")
+          document.addEventListener("DOMContentLoaded", init);
+        else init();
+      })();
+    </script>
+  </body>
+</html>
